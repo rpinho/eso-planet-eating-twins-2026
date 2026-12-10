@@ -1,0 +1,48 @@
+{
+  "dr3": {
+    "5668676409117097984": {
+      "teff_gspphot": 6123.1636,
+      "logg_gspphot": 4.3119,
+      "mh_gspphot": -0.2626,
+      "teff_gspspec": 5974.0,
+      "logg_gspspec": 3.99,
+      "mh_gspspec": -0.03,
+      "alphafe_gspspec": 0.25,
+      "mass_flame": 1.1340643,
+      "age_flame": 1.8443913,
+      "rave_obs_id": null,
+      "clean_ravedr5_oid": null
+    },
+    "5668675653202854528": {
+      "teff_gspphot": 5969.396,
+      "logg_gspphot": 4.3287,
+      "mh_gspphot": -0.303,
+      "teff_gspspec": 6192.0,
+      "logg_gspspec": 4.3,
+      "mh_gspspec": -0.07,
+      "alphafe_gspspec": 0.15,
+      "mass_flame": 1.0578569,
+      "age_flame": 5.12668,
+      "rave_obs_id": "J102339.7-192354",
+      "clean_ravedr5_oid": 342090
+    }
+  },
+  "eso_p116": [
+    {
+      "proposal_id": "116.28NN.001",
+      "target_name": "G5668676409117097984",
+      "instrument_name": "ESPRESSO",
+      "snr": 54.2,
+      "obs_release_date": "2027-04-02T05:36:51Z",
+      "dp_id": "ADP.2026-04-05T00:11:35.452"
+    },
+    {
+      "proposal_id": "116.28NN.001",
+      "target_name": "G5668675653202854528",
+      "instrument_name": "ESPRESSO",
+      "snr": 43.3,
+      "obs_release_date": "2027-04-02T05:47:18Z",
+      "dp_id": "ADP.2026-04-05T00:11:35.255"
+    }
+  ]
+}

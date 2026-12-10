@@ -1,0 +1,8 @@
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+pyarrow==26.0.1
+astropy==8.0.3
+pyvo==1.10.0
+requests==2.34.2
+matplotlib==3.11.2
