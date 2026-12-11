@@ -1,5 +1,7 @@
 # ESO Phase 3 Differential Spectroscopy Survey for Chemically Contrastive Twin Stars
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25075216.svg)](https://doi.org/10.5281/zenodo.25075216)
+
 Reproducible Python pipeline searching public high-resolution ESO Phase 3 spectroscopy (`ESPRESSO`, `HARPS`, `UVES`, `FEROS`; $R \ge 48{,}000$) cross-matched with El-Badry et al. (2021) wide binaries, ESA Gaia DR4 astrometry/NSS vetoes, and literature control samples.
 
 Primary candidate highlighted in this release: **`TYC 6068-1392-1 / TYC 6068-1401-1`** (`Gaia DR3/DR4 5668676409117097984 / 5668675653202854528`), reported in [REPORT_ESO_HIGHRES_TWINS.md](REPORT_ESO_HIGHRES_TWINS.md) along with out-of-sample Leave-One-Out (`LOO`) variance-inflation calibrations, goodness-of-fit diagnostics, Li systematic sensitivity tests, and scoop-risk caveats.
@@ -58,3 +60,7 @@ PYTHONDONTWRITEBYTECODE=1 python 05_make_figures_and_report.py
   - **ESO `FEROS` Program `0109.A-9001(A)`** (*"Monitoring a search for detached black holes and neutron stars in binaries"*, PI: H.-W. Rix): `2022-05-09/10`.
 - **Full Survey & Control Archive (`61` Public ESO Programs):** Across all 135 measured twin and control pairs (and the `Be II` verification frames), `743` used FITS spectra originate from 61 public ESO Phase 3 programs (`7 ESPRESSO`, `4 FEROS`, `42 HARPS`, `8 UVES` — complete manifest in `eso_program_attributions.csv`; `work/fits_cache/` holds `782` downloaded archival `2014–2025` files, including `39` extra candidate/control frames filtered out by instrument or overlap cuts, with zero `ADP.2026*` files). This includes `16` public `116.28NN.001` spectra from late 2025 (released `2026-10-09` through `2026-12-06`) used for 6 other `ESPRESSO` survey/control pairs.
 - **External Catalogs:** ESA Gaia DR3 / DR4 (`gea.esac.esa.int`), SIMBAD (`simbad.cfa.harvard.edu`), El-Badry et al. (2021, `MNRAS 506, 2269`).
+
+## Citation
+
+> Pinho, R. (2026). *High-Resolution ESO Phase 3 Differential Spectroscopy Survey for Chemically Contrastive Twin Stars and Analysis of TYC 6068-1392-1 / TYC 6068-1401-1* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25075216 (Concept DOI: https://doi.org/10.5281/zenodo.25075215)
